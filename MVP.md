@@ -19,7 +19,7 @@
 - User close a conversation
 - User can reply to a user 
 
-#4. invitations to workspace
+# 4. invitations to workspace
 - owner can invite a user to a workspace
 - user can view an invitations to a workspace
 - user can deny a invitation
