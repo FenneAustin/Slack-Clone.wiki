@@ -1,4 +1,4 @@
-### 1. Workspaces
+## 1. Workspaces
 
 ## Create
 
@@ -30,7 +30,7 @@
 * Upon clicking delete another modal should ask if you are sure you want to delete this workspace
 
 
-### 2. Channels
+## 2. Channels
 
 ## Create
 
@@ -59,7 +59,7 @@
 * Ability to see a delete button on the settings modal if admin
 * Upon clicking delete another modal should ask if you are sure you want to delete this channel
 
-### 3. Direct messages
+## 3. Direct messages
 
 ## Create
 
@@ -88,7 +88,7 @@
 * Ability to see a delete button on the dm
 * Upon clicking delete another modal should ask if you are sure you want to delete this dm
 
-### 4. Workspace invitations
+## 4. Workspace invitations
 
 ## Create
 
