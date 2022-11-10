@@ -220,6 +220,21 @@ Returns all the workspaces the current user is associated with
   * Headers:
    * Content-Type: application/json
   * Body:
+    
+    ```json
+     {
+      "Workspaces": [
+        {
+          "id": 1,
+          "ownerId": 1,
+          "name": "App Academy",
+          "workspace_image_id": "image url"
+        }
+      ]
+    }
+    ```
+
+### Get details of a workspaces from an id 
 
    
 
