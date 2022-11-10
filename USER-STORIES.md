@@ -3,7 +3,7 @@
 ## Create
 
 * As a logged in user, I want to be able to create a new workspace
-## Acceptance Criteriia: I should be able to...
+# Acceptance Criteriia: I should be able to...
 # Click on a '+' button on the vertical navbar on the left side that takes me to a create workspace page where user can edit workspace info
 # have a workspace name section to fill in
 # have a workspace profile picture to fill in 
@@ -35,7 +35,7 @@
 ## Create
 
 * As a logged in user, I want to be able to create a new channel
-## Acceptance Criteriia: I should be able to...
+# Acceptance Criteriia: I should be able to...
 # Click on a '+' button on the vertical navbar next to the tag 'channels' that bring up a create channel modal page where user can edit channel info
 # have a channel name section to fill in
 # see a notification if name reaches max limit
@@ -64,7 +64,7 @@
 ## Create
 
 * As a logged in user, I want to be able to create a new dm
-## Acceptance Criteriia: I should be able to...
+# Acceptance Criteriia: I should be able to...
 # Click on a '+' button on the vertical navbar next to the tag 'Direct messages' that bring up a create messaages modal page where user can edit message info
 # have a user name section to fill in
 # user dming must exists
@@ -93,7 +93,7 @@
 ## Create
 
 * As a logged in admin user, I want to be able to add new people to workspace
-## Acceptance Criteriia: I should be able to...
+# Acceptance Criteriia: I should be able to...
 # Click on a '+' button on the vertical navbar next to the tag 'workspace name here' that bring up a modal page where user can add other users by email
 # have a user email section to fill in
 # hit send button to create the invitation 
