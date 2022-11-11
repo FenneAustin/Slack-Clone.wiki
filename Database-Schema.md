@@ -1,1 +1,1 @@
-![database schema](https://asset.cloudinary.com/dugmjvzmx/0dfee162894ffb3407909cd8449791fb)
+![database schema](https://res.cloudinary.com/dugmjvzmx/image/upload/v1668131774/Slack-Clone_2_umpclc.png)
